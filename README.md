@@ -16,7 +16,7 @@ Open `index.html` through any local static web server to preview. No package ins
 - `script.js`: mobile navigation, character previews, collection tabs and keyboard-accessible image previews.
 - `assets/`: selected web-sized artwork and screenshots from the development build. Screenshot views may show progressed/unlocked content.
 
-The game is in closed testing for Android (owner confirmed 3 November 2026). The page intentionally makes no store availability, release date, purchase, multiplayer, or achievements promises. Add a store link only after its public listing is verified.
+The game is released on Google Play (owner confirmed 11 December 2026): https://play.google.com/store/apps/details?id=com.minnymedia.fanorona. Download links appear in the hero, contact section and footer.
 
 ## Credits and rights
 
